@@ -1,6 +1,6 @@
 # F Labs — Developer, AI-Agent, EU Compliance & Quant Tools
 
-> Open-source CLIs, GitHub Actions, a **free 11-tool read-only Remote MCP server**, **5 pay-per-event Apify Store Actors**, and **32 zero-upload browser tools**.
+> Open-source CLIs, GitHub Actions, a **free 11-tool read-only Remote MCP server**, **5 pay-per-event Apify Store Actors**, and **33 zero-upload browser tools**.
 
 ---
 
@@ -34,7 +34,7 @@ claude mcp add --transport http flabs https://eu-compliance-suite-api-w9d7.verce
 
 - **CI/CD Actions:** [flabs-ai-search-audit-action](https://github.com/fungfungfung/flabs-ai-search-audit-action) · [flabs-backtest-audit-action](https://github.com/fungfungfung/flabs-backtest-audit-action) · [flabs-mcp-security-action](https://github.com/fungfungfung/flabs-mcp-security-action) · [flabs-eu-compliance-action](https://github.com/fungfungfung/flabs-eu-compliance-action)
 - **Offline CLIs:** [flabs-site-audit](https://github.com/fungfungfung/flabs-site-audit) · [flabs-backtest-audit](https://github.com/fungfungfung/flabs-backtest-audit)
-- **AI Dev Kits:** [flabs-cursor-claude-rules](https://github.com/fungfungfung/flabs-cursor-claude-rules) · [flabs-ai-chat-to-obsidian](https://github.com/fungfungfung/flabs-ai-chat-to-obsidian)
+- **AI Dev Kits:** [flabs-remote-mcp-starter](https://github.com/fungfungfung/flabs-remote-mcp-starter) · [flabs-cursor-claude-rules](https://github.com/fungfungfung/flabs-cursor-claude-rules) · [flabs-ai-chat-to-obsidian](https://github.com/fungfungfung/flabs-ai-chat-to-obsidian)
 
 ---
 
@@ -44,7 +44,8 @@ claude mcp add --transport http flabs https://eu-compliance-suite-api-w9d7.verce
 - **EU AI Act & EmpCo Checker:** https://eu-compliance-suite-api-w9d7.vercel.app/eu-ai-act-checker
 - **5-in-1 Website Audit Report:** https://eu-compliance-suite-api-w9d7.vercel.app/site-audit
 - **LLM API Cost Comparator:** https://eu-compliance-suite-api-w9d7.vercel.app/ai-pricing
-- **All 32 Tools Hub:** https://eu-compliance-suite-api-w9d7.vercel.app/
+- **PromptShield PII & Secret Redactor:** https://eu-compliance-suite-api-w9d7.vercel.app/prompt-shield
+- **All 33 Tools Hub:** https://eu-compliance-suite-api-w9d7.vercel.app/
 
 ## Pro Indie Toolkits
 
