@@ -1,6 +1,6 @@
 # F Labs — Developer, AI-Agent, EU Compliance & Quant Tools
 
-> Open-source CLIs, GitHub Actions, a **free 11-tool read-only Remote MCP server**, **5 pay-per-event Apify Store Actors**, and **34 zero-upload browser tools**.
+> Open-source CLIs, GitHub Actions, a **free 11-tool read-only Remote MCP server**, **5 pay-per-event Apify Store Actors**, and **35 zero-upload browser tools**.
 
 ---
 
@@ -46,7 +46,8 @@ claude mcp add --transport http flabs https://eu-compliance-suite-api-w9d7.verce
 - **LLM API Cost Comparator:** https://eu-compliance-suite-api-w9d7.vercel.app/ai-pricing
 - **PromptShield PII & Secret Redactor:** https://eu-compliance-suite-api-w9d7.vercel.app/prompt-shield
 - **AI Crawler `robots.txt` Generator:** https://eu-compliance-suite-api-w9d7.vercel.app/robots-gen
-- **All 34 Tools Hub:** https://eu-compliance-suite-api-w9d7.vercel.app/
+- **Whole-Share Position Sizer & ATR Calculator:** https://eu-compliance-suite-api-w9d7.vercel.app/position-size
+- **All 35 Tools Hub:** https://eu-compliance-suite-api-w9d7.vercel.app/
 
 ## Pro Indie Toolkits
 
