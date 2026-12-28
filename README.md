@@ -1,6 +1,6 @@
 # F Labs — Developer, AI-Agent, EU Compliance & Quant Tools
 
-> Open-source CLIs, GitHub Actions, a **free 11-tool read-only Remote MCP server**, **5 pay-per-event Apify Store Actors**, and **35 zero-upload browser tools**.
+> Open-source CLIs, GitHub Actions, a **free 11-tool read-only Remote MCP server**, **5 pay-per-event Apify Store Actors**, and **36 zero-upload browser tools**.
 
 ---
 
@@ -47,9 +47,12 @@ claude mcp add --transport http flabs https://eu-compliance-suite-api-w9d7.verce
 - **PromptShield PII & Secret Redactor:** https://eu-compliance-suite-api-w9d7.vercel.app/prompt-shield
 - **AI Crawler `robots.txt` Generator:** https://eu-compliance-suite-api-w9d7.vercel.app/robots-gen
 - **Whole-Share Position Sizer & ATR Calculator:** https://eu-compliance-suite-api-w9d7.vercel.app/position-size
-- **All 35 Tools Hub:** https://eu-compliance-suite-api-w9d7.vercel.app/
+- **Koneko Focus Cat Pomodoro (Notion / OBS):** https://eu-compliance-suite-api-w9d7.vercel.app/cat-pomodoro
+- **All 36 Tools Hub:** https://eu-compliance-suite-api-w9d7.vercel.app/
 
 ## Pro Indie Toolkits
+
+- **Koneko Cursor — 4 Cozy Picture-Book Cats for Chrome & Edge ($5):** https://nelsonite756.gumroad.com/l/mgpoxm
 
 - **F Labs Quant Kit ($19):** https://nelsonite756.gumroad.com/l/ckhuakb (WithdrawSim Pro + 2 Zero-Repaint Pine v6 Indicators)
 - **Itch.io 13-in-1 Pixel RPG & Godot 4 Winter Sale ($6.90, Save 87%):** https://itch.io/s/240668/f-labs-2d3d-gamedev-sprite-tileset-power-bundle
