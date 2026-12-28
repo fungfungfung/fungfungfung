@@ -1,6 +1,6 @@
 # F Labs — Developer, AI-Agent, EU Compliance & Quant Tools
 
-> Open-source CLIs, GitHub Actions, a **free 11-tool read-only Remote MCP server**, **5 pay-per-event Apify Store Actors**, and **36 zero-upload browser tools**.
+> Open-source CLIs, GitHub Actions, a **free 11-tool read-only Remote MCP server**, **5 pay-per-event Apify Store Actors**, and **37 zero-upload browser tools**.
 
 ---
 
@@ -48,7 +48,8 @@ claude mcp add --transport http flabs https://eu-compliance-suite-api-w9d7.verce
 - **AI Crawler `robots.txt` Generator:** https://eu-compliance-suite-api-w9d7.vercel.app/robots-gen
 - **Whole-Share Position Sizer & ATR Calculator:** https://eu-compliance-suite-api-w9d7.vercel.app/position-size
 - **Koneko Focus Cat Pomodoro (Notion / OBS):** https://eu-compliance-suite-api-w9d7.vercel.app/cat-pomodoro
-- **All 36 Tools Hub:** https://eu-compliance-suite-api-w9d7.vercel.app/
+- **Koneko 2027 Paw Habit Tracker (Notion):** https://eu-compliance-suite-api-w9d7.vercel.app/cat-habit
+- **All 37 Tools Hub:** https://eu-compliance-suite-api-w9d7.vercel.app/
 
 ## Pro Indie Toolkits
 
